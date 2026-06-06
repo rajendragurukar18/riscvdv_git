@@ -1,0 +1,59 @@
+xrun(64): 20.09-s009: (c) Copyright 1995-2021 Cadence Design Systems, Inc.
+TOOL:	xrun(64)	20.09-s009: Started on Apr 10, 2026 at 16:59:54 IST
+xrun
+	-64bit
+	-sv
+	-uvm
+	riscv_instr_-uvmhome
+	/tools/cadence_march2021/XCELIUM2009/tools/methodology/UVM/CDNS-1.2
+	riscv_instr_-f
+	files.f
+	riscv_instr_-top
+	riscv_instr_gen_tb_top
+	riscv_instr_+UVM_TESTNAME=riscv_instr_test
+	riscv_instr_+instr_cnt=200
+	riscv_instr_+gen_only=1
+	riscv_instr_+isa=rv32imac
+	riscv_instr_+enable_amo=1
+	riscv_instr_+directed_instr_0=riscv_amo_instr_stream,200
+	riscv_instr_+ntb_random_seed=100
+	riscv_instr_-access
+	+rwc
+	riscv_instr_-l
+	run_100.log
+
+   User defined plus("+") options:
+	+rwc
+
+xrun: *E,FMUK: The type of the file (riscv_instr_-uvmhome) could not be determined.
+xrun: *E,FILEMIS: Cannot find the provided file riscv_instr_-uvmhome.
+xrun: *E,FMUK: The type of the file (/tools/cadence_march2021/XCELIUM2009/tools/methodology/UVM/CDNS-1.2) could not be determined.
+xrun: *E,FMUK: The type of the file (riscv_instr_-f) could not be determined.
+xrun: *E,FILEMIS: Cannot find the provided file riscv_instr_-f.
+xrun: *E,FMUK: The type of the file (files.f) could not be determined.
+xrun: *E,FILEMIS: Cannot find the provided file files.f.
+xrun: *E,FMUK: The type of the file (riscv_instr_-top) could not be determined.
+xrun: *E,FILEMIS: Cannot find the provided file riscv_instr_-top.
+xrun: *E,FMUK: The type of the file (riscv_instr_gen_tb_top) could not be determined.
+xrun: *E,FILEMIS: Cannot find the provided file riscv_instr_gen_tb_top.
+xrun: *E,FMUK: The type of the file (riscv_instr_+UVM_TESTNAME=riscv_instr_test) could not be determined.
+xrun: *E,FILEMIS: Cannot find the provided file riscv_instr_+UVM_TESTNAME=riscv_instr_test.
+xrun: *E,FMUK: The type of the file (riscv_instr_+instr_cnt=200) could not be determined.
+xrun: *E,FILEMIS: Cannot find the provided file riscv_instr_+instr_cnt=200.
+xrun: *E,FMUK: The type of the file (riscv_instr_+gen_only=1) could not be determined.
+xrun: *E,FILEMIS: Cannot find the provided file riscv_instr_+gen_only=1.
+xrun: *E,FMUK: The type of the file (riscv_instr_+isa=rv32imac) could not be determined.
+xrun: *E,FILEMIS: Cannot find the provided file riscv_instr_+isa=rv32imac.
+xrun: *E,FMUK: The type of the file (riscv_instr_+enable_amo=1) could not be determined.
+xrun: *E,FILEMIS: Cannot find the provided file riscv_instr_+enable_amo=1.
+xrun: *E,FMUK: The type of the file (riscv_instr_+directed_instr_0=riscv_amo_instr_stream,200) could not be determined.
+xrun: *E,FILEMIS: Cannot find the provided file riscv_instr_+directed_instr_0=riscv_amo_instr_stream,200.
+xrun: *E,FMUK: The type of the file (riscv_instr_+ntb_random_seed=100) could not be determined.
+xrun: *E,FILEMIS: Cannot find the provided file riscv_instr_+ntb_random_seed=100.
+xrun: *E,FMUK: The type of the file (riscv_instr_-access) could not be determined.
+xrun: *E,FILEMIS: Cannot find the provided file riscv_instr_-access.
+xrun: *E,FMUK: The type of the file (riscv_instr_-l) could not be determined.
+xrun: *E,FILEMIS: Cannot find the provided file riscv_instr_-l.
+xrun: *E,FMUK: The type of the file (run_100.log) could not be determined.
+xrun: *E,FILEMIS: Cannot find the provided file run_100.log.
+TOOL:	xrun(64)	20.09-s009: Exiting on Apr 10, 2026 at 16:59:54 IST  (total: 00:00:00)
